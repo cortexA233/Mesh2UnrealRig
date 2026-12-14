@@ -1,0 +1,59 @@
+{
+  "engine": "5.8.3-58210709+++UE5+Release-5.8",
+  "clips": [
+    {
+      "name": "Iron",
+      "profile": "Biped",
+      "facing": "+Y",
+      "skin": "Auto",
+      "input_vertices": 19767,
+      "input_triangles": 38454,
+      "input_bones": 0,
+      "input_skin_weights": false,
+      "source_sha256": "4be1d21108a72572218f9248af48f4967ef91c6db22a3c5660ab41001315f241",
+      "guides": 19,
+      "bones": 20,
+      "IK_endpoints": [
+        "foot_l",
+        "foot_r",
+        "hand_l",
+        "hand_r"
+      ],
+      "isolated_probes": "pass",
+      "fps": 30,
+      "frame_step": 3,
+      "samples": 111,
+      "moving_joint": "hand_r",
+      "peak_displacement_cm": 53.37174,
+      "reference_joint": "foot_l",
+      "peak_reference_displacement_cm": 5e-06
+    },
+    {
+      "name": "Fox",
+      "profile": "Quadruped",
+      "facing": "+Y",
+      "skin": "Smooth",
+      "input_vertices": 1728,
+      "input_triangles": 576,
+      "input_bones": 0,
+      "input_skin_weights": false,
+      "source_sha256": "ea93a86b89049e2bb3bc729c87dad8c41ea1b643541c95527ad198b12fccb4dc",
+      "guides": 21,
+      "bones": 22,
+      "IK_endpoints": [
+        "hind_foot_l",
+        "hind_foot_r",
+        "front_foot_l",
+        "front_foot_r"
+      ],
+      "isolated_probes": "pass",
+      "fps": 30,
+      "frame_step": 3,
+      "samples": 81,
+      "moving_joint": "front_foot_l",
+      "peak_displacement_cm": 15.61152,
+      "reference_joint": "front_foot_r",
+      "peak_reference_displacement_cm": 3e-06
+    }
+  ]
+}

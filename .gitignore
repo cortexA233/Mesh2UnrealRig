@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+[Bb]inaries/
+[Dd]erivedDataCache/
+[Ii]ntermediate/
+[Ss]aved/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db

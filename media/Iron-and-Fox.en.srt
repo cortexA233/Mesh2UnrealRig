@@ -1,0 +1,167 @@
+1
+00:00:00,409 --> 00:00:02,671
+These two rigs started as static meshes.
+
+2
+00:00:02,968 --> 00:00:06,467
+Let's build Iron and the fox from scratch in Unreal Engine.
+
+3
+00:00:07,448 --> 00:00:10,627
+I'm using Unreal's Python tools to run Mesh to Rig.
+
+4
+00:00:10,953 --> 00:00:12,916
+You can follow along from the toolbar.
+
+5
+00:00:13,917 --> 00:00:17,608
+First, import Iron's FBX as a single static mesh.
+
+6
+00:00:17,911 --> 00:00:20,556
+There are no bones or skin weights on this model.
+
+7
+00:00:21,507 --> 00:00:24,622
+Choose Biped. This import faces positive Y.
+
+8
+00:00:24,918 --> 00:00:27,969
+Set skinning to Auto and turn on Review Joint Guides.
+
+9
+00:00:28,947 --> 00:00:32,211
+Check the shoulders, elbows and knees against the wireframe.
+
+10
+00:00:32,536 --> 00:00:35,117
+If a pivot is off, select its sphere and move it.
+
+11
+00:00:36,139 --> 00:00:38,635
+Hide the mesh for a clearer look at the hierarchy.
+
+12
+00:00:38,954 --> 00:00:41,728
+The colored axes show how the joint is oriented.
+
+13
+00:00:42,750 --> 00:00:45,267
+Select the upper arm and turn on the weight map.
+
+14
+00:00:45,617 --> 00:00:49,585
+Now select the forearm. Watch the red area move across the elbow.
+
+15
+00:00:50,950 --> 00:00:52,294
+Choose Build from Guides.
+
+16
+00:00:52,644 --> 00:00:56,249
+Unreal saves a skeleton, a skeletal mesh and a Control Rig.
+
+17
+00:00:57,550 --> 00:01:00,473
+Open the Control Rig to see the generated graph.
+
+18
+00:01:00,814 --> 00:01:03,268
+You can edit the forward and backward solves here.
+
+19
+00:01:04,332 --> 00:01:06,529
+Add the skeletal mesh to a Level Sequence.
+
+20
+00:01:06,844 --> 00:01:09,937
+The default rig gives us a target for each hand and foot.
+
+21
+00:01:10,950 --> 00:01:12,571
+I've added keys for this test.
+
+22
+00:01:12,921 --> 00:01:16,719
+The right hand waves, then both arms reach forward as the knees bend.
+
+23
+00:01:18,350 --> 00:01:20,163
+Watch the feet as the hips drop.
+
+24
+00:01:20,513 --> 00:01:22,049
+Both feet stay on the floor.
+
+25
+00:01:23,750 --> 00:01:27,761
+Now for the fox. I'm importing a static copy of the Khronos model.
+
+26
+00:01:28,090 --> 00:01:30,906
+Its original rig and animation have been removed.
+
+27
+00:01:31,912 --> 00:01:35,240
+Choose Quadruped and point the forward axis along the muzzle.
+
+28
+00:01:35,539 --> 00:01:39,763
+That's positive Y again. Use Smooth skinning for this continuous surface.
+
+29
+00:01:40,750 --> 00:01:42,947
+Check the front and hind legs separately.
+
+30
+00:01:43,284 --> 00:01:46,484
+Behind the pelvis, four joints follow the curve of the tail.
+
+31
+00:01:47,446 --> 00:01:50,262
+The pole marker shows the intended bend direction.
+
+32
+00:01:50,514 --> 00:01:52,349
+Check it from the side before binding.
+
+33
+00:01:53,250 --> 00:01:55,319
+Compare the hind thigh with the front leg.
+
+34
+00:01:55,669 --> 00:01:59,339
+The color should fade across the joint without spreading to the other paws.
+
+35
+00:02:00,450 --> 00:02:01,773
+Build from Guides again.
+
+36
+00:02:02,123 --> 00:02:05,984
+This time, the finished skeleton has twenty-two bones, including the root.
+
+37
+00:02:08,250 --> 00:02:11,450
+Open the fox in Sequencer and select the left front paw.
+
+38
+00:02:11,800 --> 00:02:14,808
+I've keyed a lift and a reach, then a return to the floor.
+
+39
+00:02:16,950 --> 00:02:19,595
+The paw travels just over fifteen centimeters.
+
+40
+00:02:19,945 --> 00:02:22,889
+The other front paw stays planted while the tail swings.
+
+41
+00:02:24,550 --> 00:02:26,939
+Both rigs are now playing in the same sequence.
+
+42
+00:02:27,289 --> 00:02:32,004
+Use the plugin and the step-by-step guide in the repository to try your own mesh.

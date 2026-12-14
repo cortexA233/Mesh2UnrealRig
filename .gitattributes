@@ -1,0 +1,13 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.sha256 text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.uplugin text eol=lf
+*.json text eol=lf
+*.srt text eol=lf
+*.uasset binary
+*.mp4 binary
+*.gif binary
+*.zip binary
